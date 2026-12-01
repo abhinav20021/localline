@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "LL-0000",
+    "name": "Oven Lane",
+    "trade": "cake",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 750,
+      "ready": "20:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0001",
+    "name": "Amma’s Home Bakes",
+    "trade": "cake",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.4,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 850,
+      "ready": "17:30",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0002",
+    "name": "Crumb Studio",
+    "trade": "cake",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5071,
+    "lng": 78.3616,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "custom cake",
+      "chocolate"
+    ],
+    "quote": {
+      "rate": 0,
+      "ready": "",
+      "capacity": 0
+    }
+  },
+  {
+    "id": "LL-0010",
+    "name": "Kukatpally Bakes Corner",
+    "trade": "cake",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 755,
+      "ready": "20:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0011",
+    "name": "Tara Bakes",
+    "trade": "cake",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.4,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 855,
+      "ready": "17:30",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0012",
+    "name": "Kukatpally Bakes Express",
+    "trade": "cake",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4961,
+    "lng": 78.4186,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "custom cake",
+      "chocolate"
+    ],
+    "quote": {
+      "rate": 0,
+      "ready": "",
+      "capacity": 0
+    }
+  },
+  {
+    "id": "LL-0020",
+    "name": "Chandanagar Bakes Corner",
+    "trade": "cake",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 760,
+      "ready": "20:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0021",
+    "name": "Kiran Bakes",
+    "trade": "cake",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.4,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "custom cake",
+      "chocolate",
+      "vanilla",
+      "eggless"
+    ],
+    "quote": {
+      "rate": 860,
+      "ready": "17:30",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0022",
+    "name": "Chandanagar Bakes Express",
+    "trade": "cake",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5051,
+    "lng": 78.3316,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "custom cake",
+      "chocolate"
+    ],
+    "quote": {
+      "rate": 0,
+      "ready": "",
+      "capacity": 0
+    }
+  },
+  {
+    "id": "LL-0100",
+    "name": "Needle Street",
+    "trade": "tailor",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 250,
+      "ready": "19:00",
+      "capacity": 5
+    }
+  },
+  {
+    "id": "LL-0101",
+    "name": "Sita Stitches",
+    "trade": "tailor",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.5,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 350,
+      "ready": "16:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0110",
+    "name": "Kukatpally Alterations Corner",
+    "trade": "tailor",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 255,
+      "ready": "19:00",
+      "capacity": 5
+    }
+  },
+  {
+    "id": "LL-0111",
+    "name": "Kiran Alterations",
+    "trade": "tailor",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.5,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 355,
+      "ready": "16:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0120",
+    "name": "Chandanagar Alterations Corner",
+    "trade": "tailor",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 260,
+      "ready": "19:00",
+      "capacity": 5
+    }
+  },
+  {
+    "id": "LL-0121",
+    "name": "Nila Alterations",
+    "trade": "tailor",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.5,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "clothing alteration"
+    ],
+    "quote": {
+      "rate": 360,
+      "ready": "16:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0200",
+    "name": "Lunch Lane",
+    "trade": "food",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 85,
+      "ready": "14:00",
+      "capacity": 100
+    }
+  },
+  {
+    "id": "LL-0201",
+    "name": "Lakshmi’s Kitchen",
+    "trade": "food",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.6,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 95,
+      "ready": "12:30",
+      "capacity": 60
+    }
+  },
+  {
+    "id": "LL-0210",
+    "name": "Kukatpally Tiffins Corner",
+    "trade": "food",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 90,
+      "ready": "14:00",
+      "capacity": 100
+    }
+  },
+  {
+    "id": "LL-0211",
+    "name": "Nila Tiffins",
+    "trade": "food",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.6,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 100,
+      "ready": "12:30",
+      "capacity": 60
+    }
+  },
+  {
+    "id": "LL-0220",
+    "name": "Chandanagar Tiffins Corner",
+    "trade": "food",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 95,
+      "ready": "14:00",
+      "capacity": 100
+    }
+  },
+  {
+    "id": "LL-0221",
+    "name": "Ayaan Tiffins",
+    "trade": "food",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.6,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "packed meals",
+      "vegetarian"
+    ],
+    "quote": {
+      "rate": 105,
+      "ready": "12:30",
+      "capacity": 60
+    }
+  },
+  {
+    "id": "LL-0300",
+    "name": "Ink Junction",
+    "trade": "print",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 5,
+      "ready": "16:00",
+      "capacity": 500
+    }
+  },
+  {
+    "id": "LL-0301",
+    "name": "Paper Street",
+    "trade": "print",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 7,
+      "ready": "11:00",
+      "capacity": 300
+    }
+  },
+  {
+    "id": "LL-0310",
+    "name": "Kukatpally Prints Corner",
+    "trade": "print",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 10,
+      "ready": "16:00",
+      "capacity": 500
+    }
+  },
+  {
+    "id": "LL-0311",
+    "name": "Ayaan Prints",
+    "trade": "print",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 12,
+      "ready": "11:00",
+      "capacity": 300
+    }
+  },
+  {
+    "id": "LL-0320",
+    "name": "Chandanagar Prints Corner",
+    "trade": "print",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 15,
+      "ready": "16:00",
+      "capacity": 500
+    }
+  },
+  {
+    "id": "LL-0321",
+    "name": "Meera Prints",
+    "trade": "print",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "document printing",
+      "colour",
+      "color",
+      "double-sided"
+    ],
+    "quote": {
+      "rate": 17,
+      "ready": "11:00",
+      "capacity": 300
+    }
+  },
+  {
+    "id": "LL-0400",
+    "name": "Petal Bazaar",
+    "trade": "flowers",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 450,
+      "ready": "18:00",
+      "capacity": 20
+    }
+  },
+  {
+    "id": "LL-0401",
+    "name": "Jasmine Courtyard",
+    "trade": "flowers",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.8,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 520,
+      "ready": "14:00",
+      "capacity": 10
+    }
+  },
+  {
+    "id": "LL-0410",
+    "name": "Kukatpally Flowers Corner",
+    "trade": "flowers",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 455,
+      "ready": "18:00",
+      "capacity": 20
+    }
+  },
+  {
+    "id": "LL-0411",
+    "name": "Meera Flowers",
+    "trade": "flowers",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.8,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 525,
+      "ready": "14:00",
+      "capacity": 10
+    }
+  },
+  {
+    "id": "LL-0420",
+    "name": "Chandanagar Flowers Corner",
+    "trade": "flowers",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 460,
+      "ready": "18:00",
+      "capacity": 20
+    }
+  },
+  {
+    "id": "LL-0421",
+    "name": "Mohan Flowers",
+    "trade": "flowers",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.8,
+    "source": "opt_in_home_directory",
+    "delivery": true,
+    "capabilities": [
+      "flower arrangements"
+    ],
+    "quote": {
+      "rate": 530,
+      "ready": "14:00",
+      "capacity": 10
+    }
+  },
+  {
+    "id": "LL-0500",
+    "name": "Neighbourhood Plumbing",
+    "trade": "plumber",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 350,
+      "ready": "17:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0501",
+    "name": "Ravi Plumbing Works",
+    "trade": "plumber",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 450,
+      "ready": "12:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0510",
+    "name": "Kukatpally Plumbing Corner",
+    "trade": "plumber",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 355,
+      "ready": "17:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0511",
+    "name": "Mohan Plumbing",
+    "trade": "plumber",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 455,
+      "ready": "12:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0520",
+    "name": "Chandanagar Plumbing Corner",
+    "trade": "plumber",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 360,
+      "ready": "17:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0521",
+    "name": "Rani Plumbing",
+    "trade": "plumber",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "plumbing visit"
+    ],
+    "quote": {
+      "rate": 460,
+      "ready": "12:00",
+      "capacity": 1
+    }
+  },
+  {
+    "id": "LL-0600",
+    "name": "Pocket Fix",
+    "trade": "repair",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1500,
+      "ready": "18:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0601",
+    "name": "Mobile Corner",
+    "trade": "repair",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1850,
+      "ready": "15:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0610",
+    "name": "Kukatpally Mobiles Corner",
+    "trade": "repair",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1505,
+      "ready": "18:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0611",
+    "name": "Rani Mobiles",
+    "trade": "repair",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1855,
+      "ready": "15:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0620",
+    "name": "Chandanagar Mobiles Corner",
+    "trade": "repair",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.3,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1510,
+      "ready": "18:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0621",
+    "name": "Latha Mobiles",
+    "trade": "repair",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "mobile screen repair"
+    ],
+    "quote": {
+      "rate": 1860,
+      "ready": "15:00",
+      "capacity": 2
+    }
+  },
+  {
+    "id": "LL-0700",
+    "name": "Grain Circle",
+    "trade": "grocery",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 72,
+      "ready": "17:00",
+      "capacity": 70
+    }
+  },
+  {
+    "id": "LL-0701",
+    "name": "Deccan Rice House",
+    "trade": "grocery",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 80,
+      "ready": "13:00",
+      "capacity": 150
+    }
+  },
+  {
+    "id": "LL-0710",
+    "name": "Kukatpally Grains Corner",
+    "trade": "grocery",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 77,
+      "ready": "17:00",
+      "capacity": 70
+    }
+  },
+  {
+    "id": "LL-0711",
+    "name": "Latha Grains",
+    "trade": "grocery",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 85,
+      "ready": "13:00",
+      "capacity": 150
+    }
+  },
+  {
+    "id": "LL-0720",
+    "name": "Chandanagar Grains Corner",
+    "trade": "grocery",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.4,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 82,
+      "ready": "17:00",
+      "capacity": 70
+    }
+  },
+  {
+    "id": "LL-0721",
+    "name": "Uma Grains",
+    "trade": "grocery",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "rice supply"
+    ],
+    "quote": {
+      "rate": 90,
+      "ready": "13:00",
+      "capacity": 150
+    }
+  },
+  {
+    "id": "LL-0800",
+    "name": "Corner Styles",
+    "trade": "salon",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 250,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-0801",
+    "name": "Studio Neela",
+    "trade": "salon",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 350,
+      "ready": "14:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0810",
+    "name": "Kukatpally Salon Corner",
+    "trade": "salon",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 255,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-0811",
+    "name": "Uma Salon",
+    "trade": "salon",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 355,
+      "ready": "14:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0820",
+    "name": "Chandanagar Salon Corner",
+    "trade": "salon",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.5,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 260,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-0821",
+    "name": "Sai Salon",
+    "trade": "salon",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "haircut appointment"
+    ],
+    "quote": {
+      "rate": 360,
+      "ready": "14:00",
+      "capacity": 3
+    }
+  },
+  {
+    "id": "LL-0900",
+    "name": "Campus Paper Co",
+    "trade": "stationery",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 45,
+      "ready": "17:00",
+      "capacity": 80
+    }
+  },
+  {
+    "id": "LL-0901",
+    "name": "School Corner",
+    "trade": "stationery",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 50,
+      "ready": "12:00",
+      "capacity": 200
+    }
+  },
+  {
+    "id": "LL-0910",
+    "name": "Kukatpally Stationers Corner",
+    "trade": "stationery",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 50,
+      "ready": "17:00",
+      "capacity": 80
+    }
+  },
+  {
+    "id": "LL-0911",
+    "name": "Sai Stationers",
+    "trade": "stationery",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 55,
+      "ready": "12:00",
+      "capacity": 200
+    }
+  },
+  {
+    "id": "LL-0920",
+    "name": "Chandanagar Stationers Corner",
+    "trade": "stationery",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.6,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 55,
+      "ready": "17:00",
+      "capacity": 80
+    }
+  },
+  {
+    "id": "LL-0921",
+    "name": "Anvi Stationers",
+    "trade": "stationery",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": true,
+    "capabilities": [
+      "notebook supply"
+    ],
+    "quote": {
+      "rate": 60,
+      "ready": "12:00",
+      "capacity": 200
+    }
+  },
+  {
+    "id": "LL-1000",
+    "name": "Spoke Works",
+    "trade": "cycle",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 350,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-1001",
+    "name": "Raju Cycles",
+    "trade": "cycle",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 420,
+      "ready": "15:00",
+      "capacity": 6
+    }
+  },
+  {
+    "id": "LL-1010",
+    "name": "Kukatpally Cycles Corner",
+    "trade": "cycle",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 355,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-1011",
+    "name": "Anvi Cycles",
+    "trade": "cycle",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 425,
+      "ready": "15:00",
+      "capacity": 6
+    }
+  },
+  {
+    "id": "LL-1020",
+    "name": "Chandanagar Cycles Corner",
+    "trade": "cycle",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.7,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 360,
+      "ready": "18:00",
+      "capacity": 4
+    }
+  },
+  {
+    "id": "LL-1021",
+    "name": "Ravi Cycles",
+    "trade": "cycle",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "bicycle tune-up"
+    ],
+    "quote": {
+      "rate": 430,
+      "ready": "15:00",
+      "capacity": 6
+    }
+  },
+  {
+    "id": "LL-1100",
+    "name": "Press Corner",
+    "trade": "laundry",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5007,
+    "lng": 78.358,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 15,
+      "ready": "18:00",
+      "capacity": 40
+    }
+  },
+  {
+    "id": "LL-1101",
+    "name": "Fresh Fold",
+    "trade": "laundry",
+    "neighbourhood": "Miyapur",
+    "lat": 17.5039,
+    "lng": 78.3598,
+    "rating": 4.3,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 20,
+      "ready": "14:00",
+      "capacity": 60
+    }
+  },
+  {
+    "id": "LL-1110",
+    "name": "Kukatpally Laundry Corner",
+    "trade": "laundry",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4897,
+    "lng": 78.415,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 20,
+      "ready": "18:00",
+      "capacity": 40
+    }
+  },
+  {
+    "id": "LL-1111",
+    "name": "Ravi Laundry",
+    "trade": "laundry",
+    "neighbourhood": "Kukatpally",
+    "lat": 17.4929,
+    "lng": 78.4168,
+    "rating": 4.3,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 25,
+      "ready": "14:00",
+      "capacity": 60
+    }
+  },
+  {
+    "id": "LL-1120",
+    "name": "Chandanagar Laundry Corner",
+    "trade": "laundry",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.4987,
+    "lng": 78.328,
+    "rating": 4.8,
+    "source": "mock_places",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 25,
+      "ready": "18:00",
+      "capacity": 40
+    }
+  },
+  {
+    "id": "LL-1121",
+    "name": "Tara Laundry",
+    "trade": "laundry",
+    "neighbourhood": "Chandanagar",
+    "lat": 17.5019,
+    "lng": 78.3298,
+    "rating": 4.3,
+    "source": "opt_in_home_directory",
+    "delivery": false,
+    "capabilities": [
+      "ironing service"
+    ],
+    "quote": {
+      "rate": 30,
+      "ready": "14:00",
+      "capacity": 60
+    }
+  }
+]
